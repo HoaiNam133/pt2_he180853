@@ -26,17 +26,17 @@ class _ProductScreenState extends State<ProductScreen> {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        title: const Text("Products"),
+        title: Text("Products"),
         centerTitle: true,
       ),
       body: Column(
         children: [
           // Search
           Padding(
-            padding: const EdgeInsets.all(10),
+            padding: EdgeInsets.all(10),
             child: TextField(
               onChanged: searchProduct,
-              decoration: const InputDecoration(
+              decoration: InputDecoration(
                 hintText: "Search products...",
                 prefixIcon: Icon(Icons.search),
                 border: OutlineInputBorder(),
@@ -58,10 +58,10 @@ class _ProductScreenState extends State<ProductScreen> {
                     );
                   },
                   child: Padding(
-                    padding: const EdgeInsets.all(10),
+                    padding: EdgeInsets.all(10),
                     child: Container(
                       height: 120,
-                      padding: const EdgeInsets.all(10),decoration: BoxDecoration(border: Border.all(color: Colors.grey,),
+                      padding: EdgeInsets.all(10),decoration: BoxDecoration(border: Border.all(color: Colors.grey,),
                       borderRadius: BorderRadius.circular(10),
                       ),
                       child: Row(
